@@ -1,0 +1,3 @@
+/home/iluha/impulse/project2/cpp/build/CMakeFiles/traffic_model.dir
+/home/iluha/impulse/project2/cpp/build/CMakeFiles/edit_cache.dir
+/home/iluha/impulse/project2/cpp/build/CMakeFiles/rebuild_cache.dir
